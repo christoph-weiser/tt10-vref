@@ -41,7 +41,7 @@ Testing the bandgap voltage.
 1. Power VAPWR to 3.3V
 2. Apply ~5uA bias current to the testbuffer on ua[2].
    SMU or 620kOhm from 3.3V.
-3. Enable bandgap core. uio_in[0]=1
+3. Enable bandgap core. uio_in[2]=1
 4. Route bandgap voltage to testbuffer input. uio_in[0]=0
 5. Route buffered bandgap voltage to output pin. uio_in[1]=1
 6. Measure voltage on ua[0].
@@ -50,8 +50,8 @@ Testing the bandgap voltage.
 Testing the reference current.
 ------------------------------
 1. Power VAPWR to 3.3V
-2. Enable bandgap core. uio_in[0]=1
-3. Route reference current to output pin. uio_in[1]=1
+2. Enable bandgap core. uio_in[2]=1
+3. Route reference current to output pin. uio_in[1]=0
 4. measure current from ua[0] to GND.
 
 
